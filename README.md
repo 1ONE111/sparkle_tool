@@ -1,5 +1,17 @@
 # 네이버 크롤러 2.0
 
+> **프로그램별 저장소로 나눴습니다.** 최신 코드와 이력은 아래 저장소에서 보세요. 이 저장소는 예전 사본으로 남겨 둡니다.
+>
+> | 프로그램 | 저장소 | 하는 일 |
+> |---|---|---|
+> | 네이버 크롤러 | [naver-crawler](https://github.com/1ONE111/naver-crawler) | 네이버 카페 · 블로그 · 지식iN 지표를 URL 목록으로 모아 엑셀로 |
+> | 인스타 크롤러 | [insta-crawler](https://github.com/1ONE111/insta-crawler) | 인스타 프로필 팔로워 + 피드 · 릴스 평균 좋아요 · 댓글 · 조회수 |
+> | 블로거 서쳐 | [blogger-searcher](https://github.com/1ONE111/blogger-searcher) | 레퍼런스 블로그와 비슷한 주제의 블로거 후보 찾기 |
+> | 원고 검수기 | [manuscript-checker](https://github.com/1ONE111/manuscript-checker) | 블로그 원고(.docx)와 게시된 글 대조 검수 |
+> | 원고 검수기 (인스타) | [insta-manuscript-checker](https://github.com/1ONE111/insta-manuscript-checker) | 원고(.docx)와 인스타 캡션 대조 검수 (HTML 한 장) |
+> | 추첨 도우미 | [raffle-helper](https://github.com/1ONE111/raffle-helper) | 카페 이벤트 네이버폼 응답으로 당첨자 리스트 엑셀 만들기 |
+> | 카페초벌용 | [cafe-draft](https://github.com/1ONE111/cafe-draft) | 카페 글 링크를 바이럴 내역 양식으로 초벌 정리 |
+
 > 같은 저장소의 별도 프로그램: **[인스타 크롤러](insta_crawler/README.md)** - 인스타 프로필 링크로 팔로워 + 피드 · 릴스 최근 게시물 평균 좋아요 · 댓글 · 조회수 (`InstaCrawler.exe`)
 
 네이버 **카페 · 블로그 · 지식iN** 지표를 URL 목록으로 한 번에 모아 엑셀로 내보내는 윈도우 프로그램.
